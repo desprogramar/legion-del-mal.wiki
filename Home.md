@@ -4,4 +4,4 @@ Ola k ase
 
 ### Para mayor información
 
-[Aquí](Contact)
+[Aquí](Contacto)
